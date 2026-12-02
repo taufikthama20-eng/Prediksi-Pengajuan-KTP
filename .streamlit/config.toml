@@ -1,0 +1,11 @@
+[theme]
+base = "dark"
+primaryColor = "#4F6FB5"
+font = "sans serif"
+
+[client]
+showSidebarNavigation = false
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
